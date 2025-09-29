@@ -1,5 +1,5 @@
 import styled from "styled-components";
-import data from "../data/posts.json";
+import data from "../data/Posts.json";
 import Tabs from "./Tabs";
 import { CircleMinus, Bookmark, Ellipsis } from "lucide-react";
 import { FaHandsClapping, FaComment, FaStar } from "react-icons/fa6";

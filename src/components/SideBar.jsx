@@ -1,6 +1,6 @@
 import styled from "styled-components";
 import data from "../data/StaffPicks.json";
-import topics from "../data/topics.json";
+import topics from "../data/Topics.json";
 import follows from "../data/Follows.json";
 import { FaStar } from "react-icons/fa6";
 import { MdOutlineBookmarkAdd } from "react-icons/md";
