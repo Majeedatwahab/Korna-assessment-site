@@ -1,0 +1,33 @@
+{
+    "Topics": [
+        {
+            "id": 1,
+            "name": "Data Science"
+        },
+        {
+            "id": 2,
+            "name": "React"
+        },
+        {
+            "id": 3,
+            "name": "Coding"
+        },
+        {
+            "id": 4,
+            "name": "Mental Health"
+        },
+        {
+            "id": 5,
+            "name": "UX"
+        },
+        {
+            "id": 6,
+            "name": "Python"
+        },
+
+        {
+          "id": 7,
+          "name": "Productivity"
+        }
+    ]
+}

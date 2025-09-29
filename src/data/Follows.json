@@ -1,0 +1,25 @@
+{
+    "Follows": [
+        {
+            "id": 1,
+            "name": "Dr. Derek Austin",
+            "avatar": "/assets/derek.jpg",
+            "role": "AI Context Engineer: I teach LLMs to think-full... "
+
+        },
+        {
+          "id": 2,
+          "name": "ITNEXT",
+          "avatar": "/assets/derek.jpg",
+          "category": "Publication",
+          "role": "ITNEXT is a platform for IT developers & software..."
+        },
+        {
+          "id": 3,
+          "name": "Oliver Foster",
+          "avatar": "/assets/oliver.jpg",
+          "role": "Primarily proficient in the Java Programming..."
+        }
+        
+    ]
+}

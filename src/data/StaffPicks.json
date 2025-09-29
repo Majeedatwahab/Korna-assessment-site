@@ -1,0 +1,30 @@
+{
+  "StaffPicks": [
+    {
+      "id": 1,
+      "author": "Zulie @ Medium",
+      "title": "How this brand strategist uses Medium to explore ideas, repurpose content, and land clients",
+      "date": "2d ago",
+      "avatar": "/assets/infinity.jpg",
+      "icon": "",
+      "category": "The Medium Handbook"
+    },
+    {
+      "id": 2,
+      "author": "Jud Brewer MD PhD",
+      "title": "From 'I Have To' to 'I Get To': How One Word Change Rewires Your Brain",
+      "date": "5d ago",
+      "avatar": "/assets/infinity.jpg",
+      "category": ""
+    },
+
+    {
+      "id": 3,
+      "author": "Linh Nguyen",
+      "title": "Golden Design Lessions from Tokyo Metro",
+      "date": "Sep 3",
+      "avatar": "/assets/infinity.jpg",
+      "category": ""
+    }
+  ]
+}
